@@ -169,11 +169,7 @@
   Patti Master app में भी लगभग सभी तरह के cards game's available है जिन
   <a href="https://www.haucash.com/2021/07/game-khel-kar-paise-kamaye.html?m=1">games को खेलकर आप बहुत ही आसानी से बहुत सारा real cash कमा सकते हैं ।</a>
 </div>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
+
 
 
 
@@ -215,8 +211,8 @@
     हो जाएंगे और teen patti master apk download होगा ।
   </div>
   <div><br /></div>
-  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-b"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -255,8 +251,8 @@
   इस पर register करना होगा तभी आप teen patti master.apk से real cash कमा सकते
   हैं ।
 </div>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-n"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -302,8 +298,8 @@
     <li>उस OTP को इस में डालकर अपना account verify करें ।</li>
     <li>जैसे ही आप इतना करते हैं आपका account sucessful create हो जाएगा ।</li>
   </ul>
-  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-n"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -343,8 +339,8 @@
   इतना ही नहीं teen patti master apk पर आपको आपके referrals se Life time earning
   भी होती है।
 </div>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-n"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -386,8 +382,8 @@
     <a href="https://www.haucash.com/search/label/Online%20Jobs?max-results=5&amp;m=1">अन्य तरीकों से पैसे कमा सकते हो</a>
     जिनका विवरण निम्न है।
   </div>
-  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-n"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -445,8 +441,8 @@
   45 रूपए bonus add हो जायेगा और आपके account में 345 रुपए आजाएंगे।
 </div>
 <div style="text-align: left;"><br /></div>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-n"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-b" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -514,8 +510,8 @@
     &nbsp;teen patti master app से withdrawal करना बहुत ही आसान है इस app पर
     पैसो को नकालने से पहले आपको अपनी bank की सही जानकारी save करनी होगी |
   </p>
-  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-n"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -547,8 +543,8 @@
     </li>
     <li>इससे आपका पैसा अपने account में transfer कर दिया जायेगा |</li>
   </ul>
-  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-m"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-m" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -579,8 +575,8 @@
       खुलेगा, वहां आपको Mobile Number से Sing in करना है। Sing in करने के लिए
       आपको Singin लिखा हुआ दिखाई देगा उस पर click करें|</span>
   </p>
-  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-m"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -620,8 +616,8 @@
         ही ज्यादा होती जाएगी |</span>
     </li>
   </ul>
-  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-m"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-m" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -654,8 +650,8 @@
   <h3 style="text-align: left;">
     Taurus app का teen patti master में क्या Roll है ?
   </h3>
-  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+  <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-m"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-m" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -671,8 +667,8 @@
     <h3 class="tw-data-text tw-text-large tw-ta" data-placeholder="अनुवाद" id="tw-target-text" style="text-align: left;">
       <span class="Y2IQFc" lang="hi">&nbsp;Taurus Games पर अपना account कैसे बना सकते हैं ? <br /></span>
     </h3>
-    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-m"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -699,8 +695,8 @@
       </li>
     </ul>
     <h3 style="text-align: left;">Refer and earn in Taurus App</h3>
-    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-n"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -741,8 +737,8 @@
     <h3 style="text-align: left;">
       Teen Patti Master App से सम्बन्धित कुछ सवाल जवाब ।
     </h3>
-    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-n"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -765,8 +761,8 @@
     <div>
       Teen Patti Master APK मे sign up bonus 20 से लेकर 1200 मिलता है। और साथ
       में refer के recharge कर ने पर 30 commission भी मिलता है।
-    </div><script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+    </div><script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-n"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -800,8 +796,8 @@
           जिम्मेदारी पर ही सोच समझकर खेलें ।</span></i>
     </div>
     
-   <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+   <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-n"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
@@ -822,16 +818,16 @@
     </div>
     <div><br /></div>
     <div>
-      <i><span style="font-size: small;">आशा करता हूँ ये जानकारी Teen Patti Master APK Download और teen Patti
-          master Refer And Earn In Hindi 2022? आपको अच्छी लगी होगी जिससे आप teen
+      <i><span style="font-size: small;">आशा करता हूँ ये जानकारी Teen Patti Master APK Download और <a href="https://www.haucash.com/2022/05/teen-patti-master-apk-download.html">teen Patti
+          master</a> Refer And Earn In Hindi 2022? आपको अच्छी लगी होगी जिससे आप teen
           patti master apk से अच्छे खासे पैसे जरूर कमा लेंगे।</span></i>
     </div>
     <div>
       <i><span style="font-size: small;">अगर आप लोगो को हमारी यह post पसंद आई हो तो इसे अपने दोस्तो के साथ
           share जरूर करे।</span></i>
     </div>
-    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1438571603391215"></script>
-<ins class="adsbygoogle" data-ad-client="ca-pub-1438571603391215" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-m"></script>
+<ins class="adsbygoogle" data-ad-client="ca-pub-n" data-ad-format="fluid" data-ad-layout="in-article" data-ad-slot="8696685732" style="display: block; text-align: center;"></ins>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
