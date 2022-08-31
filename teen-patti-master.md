@@ -14,7 +14,7 @@ Get it On |  
 Download Link | DOWNLOAD TEEN PATTI MASTER APK
 
 <br>
-<span> </span><a data-original-attrs="{&quot;data-original-href&quot;:&quot;https://hh3.pw/aw/rs4ul&quot;}">Download Teen Patti Master<span> </span></a>
+<a href="https://hh3.pw/aw/rs4ul"><p>Download Teen Patti Master</p></a>
 
 
 
