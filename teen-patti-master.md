@@ -160,7 +160,7 @@
   <br />&nbsp;
 </h3>
 <div style="text-align: left;">
-  जैसा कि आप सभी को पता ही होगा की teen Patti Master yek online casino और
+  जैसा कि आप सभी को पता ही होगा की <a href="https://www.haucash.com/2022/05/teen-patti-master-apk-download.html">teen Patti Master</a> yek online casino और
   gambling application है।
 </div>
 <div style="text-align: left;"><br /></div>
